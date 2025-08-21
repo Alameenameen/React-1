@@ -1,0 +1,13 @@
+
+
+.drop {
+    background-color: #c1c1ca;
+    padding : 10px;
+    border-radius :20px;
+    margin : 10px;
+    box-shadow:  20px 20px 20px black;
+}
+
+.space {
+    margin-top: 20PX;
+}

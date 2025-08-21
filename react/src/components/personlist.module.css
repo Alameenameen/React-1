@@ -1,0 +1,11 @@
+
+ 
+.list {
+    background-color :rgb(255, 127, 127);
+    border-radius: 20px;
+    box-shadow: 15px 15px 15px rgb(15, 9, 0);
+    padding: 20px;
+    margin : 20px
+}
+
+ 
